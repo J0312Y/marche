@@ -21,6 +21,9 @@ import LoadingSpinner from "./components/ui/LoadingSpinner";
 import LoginSheet from "./components/t/LoginSheet";
 import UpdatePrompt from "./components/t/UpdatePrompt";
 import NavIcon from "./components/t/NavIcon";
+import { parseShareLink } from "./utils/share";
+import { mapArticle } from "./hooks/useData";
+import catalogService from "./services/catalogService";
 
 import BuyerScreens from "./modes/BuyerScreens";
 import VendorScreens from "./modes/VendorScreens";
@@ -36,7 +39,7 @@ function AppInner() {
     mode, tab, setTab, vTab, setVTab, dTab, setDTab,
     screen, setScreen, setHistory, go, pop,
     cart, cartCount, hasVendor, hasDriver,
-    login, completeProfile, toast, darkMode, setUserName, lang,
+    login, completeProfile, toast, showToast, darkMode, setUserName, lang,
     isGuest, continueAsGuest, guestPromptReason, closeGuestPrompt, exitGuestToLogin,
   } = useApp();
 
@@ -76,6 +79,23 @@ function AppInner() {
     });
     return () => { sub.then((s) => s.remove()); resume.then((s) => s.remove()); };
   }, []);
+  // Lien partagé (https://market.lamuka.tech/article/12, /boutique/12) : ouvre l'article ou la boutique dans l'app.
+  // Le lien est gardé jusqu'à ce que l'app soit prête (connexion, premier lancement terminés).
+  const [link, setLink] = useState(null);
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    CapApp.getLaunchUrl().then((r) => { const l = parseShareLink(r?.url); if (l) setLink(l); }).catch(() => {});
+    const sub = CapApp.addListener("appUrlOpen", (e) => { const l = parseShareLink(e?.url); if (l) setLink(l); });
+    return () => { sub.then((s) => s.remove()); };
+  }, []);
+  useEffect(() => {
+    if (!link || auth !== 5 || mode !== "buyer" || firstRun !== false) return;
+    setLink(null);
+    if (link.kind === "boutique") { go("vendor", { id: Number(link.id) }); return; }
+    catalogService.getArticle(link.id)
+      .then((r) => { const a = r?.article; if (a) go("detail", mapArticle({ ...a, option_groups: a.option_groups || [], images: r.images })); })
+      .catch(() => showToast("Cet article n'est plus disponible", "error"));
+  }, [link, auth, mode, firstRun]); // eslint-disable-line react-hooks/exhaustive-deps
   // Comme Toters : Accueil · Recherche · Coursier · Commandes · Compte (le panier est une barre flottante)
   const buyerTabs = [{ icon: "home", label: "Accueil" }, { icon: "search", label: "Recherche" }, { icon: "bowtie", label: "Coursier" }, { icon: "orders", label: "Commandes" }, { icon: "account", label: "Compte" }];
   const vendorTabs = [{ icon: "home", label: "Accueil" }, { icon: "orders", label: "Commandes" }, { icon: "package", label: "Catalogue" }, { icon: "chat", label: "Messages" }, { icon: "store", label: "Commerce" }];

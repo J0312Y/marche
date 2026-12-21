@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.lamuka.app",
+    "sha256_cert_fingerprints": ["E1:E5:5E:45:D5:D4:25:D2:39:EB:38:04:BB:00:EC:97:86:80:34:3F:2E:BE:7F:FF:96:3E:9B:8B:DF:25:D5:11"]
+  }
+}]

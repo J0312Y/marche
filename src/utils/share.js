@@ -10,6 +10,9 @@ export function registerShareSheet(handler) {
   showShareSheet = handler;
 }
 
+// Adresse publique des liens partagés : la page web montre l'article ou la boutique et ouvre l'app si elle est installée
+export const SHARE_BASE = "https://market.lamuka.tech";
+
 export async function share({ title, text, url }) {
   // Sur le téléphone : menu de partage natif d'Android (comme Toters)
   try {
@@ -38,11 +41,17 @@ export async function share({ title, text, url }) {
 export const shareProduct = (p) => share({
   title: p.name,
   text: `${p.name} — ${p.price?.toLocaleString?.()} FCFA sur Lamuka Market`,
-  url: `https://lamuka.market/article/${p.id}`,
+  url: `${SHARE_BASE}/article/${p.id}`,
 });
 
 export const shareVendor = (v) => share({
   title: v.name,
   text: `${v.name} sur Lamuka Market${v.desc || v.description ? " — " + (v.desc || v.description) : ""}`,
-  url: `https://lamuka.market/boutique/${v.id}`,
+  url: `${SHARE_BASE}/boutique/${v.id}`,
 });
+
+/** Lien reçu (https://market.lamuka.tech/article/12 ou lamuka://article/12) → { kind: "article" | "boutique", id } */
+export function parseShareLink(url) {
+  const m = String(url || "").match(/^(?:https?:\/\/market\.lamuka\.tech\/|lamuka:\/\/)(article|boutique)\/(\d+)/i);
+  return m ? { kind: m[1].toLowerCase(), id: m[2] } : null;
+}

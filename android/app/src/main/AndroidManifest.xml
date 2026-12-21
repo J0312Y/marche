@@ -24,6 +24,22 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
+            <!-- Liens partagés : ouvrent l'article ou la boutique dans l'app (vérifiés par /.well-known/assetlinks.json) -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="market.lamuka.tech" android:pathPrefix="/article/" />
+                <data android:scheme="https" android:host="market.lamuka.tech" android:pathPrefix="/boutique/" />
+            </intent-filter>
+            <!-- Bouton « Ouvrir dans l'app » de la page web -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="lamuka" />
+            </intent-filter>
+
         </activity>
 
         <provider

@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.lamuka.app"
-4    android:versionCode="25"
-5    android:versionName="1.0.24" >
+4    android:versionCode="26"
+5    android:versionName="1.0.25" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
@@ -11,35 +11,35 @@
 11    <!-- Permissions -->
 12
 13    <uses-permission android:name="android.permission.INTERNET" />
-13-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:42:5-67
-13-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:42:22-64
+13-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:58:5-67
+13-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:58:22-64
 14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-14-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:43:5-77
-14-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:43:22-74
+14-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:59:5-77
+14-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:59:22-74
 15    <!-- Suivi GPS du livreur -->
 16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-16-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:45:5-81
-16-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:45:22-78
+16-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:61:5-81
+16-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:61:22-78
 17    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-17-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:46:5-79
-17-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:46:22-76
+17-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:62:5-79
+17-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:62:22-76
 18    <!-- Photos produits / profil -->
 19    <uses-permission android:name="android.permission.CAMERA" />
-19-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:48:5-65
-19-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:48:22-62
+19-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:64:5-65
+19-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:64:22-62
 20
 21    <uses-feature
-21-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:49:5-91
+21-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:65:5-91
 22        android:name="android.hardware.location.gps"
-22-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:49:19-63
+22-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:65:19-63
 23        android:required="true" />
-23-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:49:64-88
+23-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:65:64-88
 24    <uses-feature
-24-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:50:5-85
+24-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:66:5-85
 25        android:name="android.hardware.camera"
-25-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:50:19-57
+25-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:66:19-57
 26        android:required="false" />
-26-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:50:58-82
+26-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:66:58-82
 27
 28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
 28-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:5-77
@@ -79,7 +79,7 @@
 44-->[androidx.core:core:1.17.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
 45
 46    <application
-46-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:4:5-38:19
+46-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:4:5-54:19
 47        android:allowBackup="true"
 47-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:5:9-35
 48        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
@@ -98,7 +98,7 @@
 55        android:usesCleartextTraffic="false" >
 55-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:6:9-45
 56        <activity
-56-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:13:9-27:20
+56-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:13:9-43:20
 57            android:name="com.lamuka.app.MainActivity"
 57-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:15:13-41
 58            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density"
@@ -123,306 +123,357 @@
 67-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:24:17-77
 67-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:24:27-74
 68            </intent-filter>
-69        </activity>
-70
-71        <provider
-72            android:name="androidx.core.content.FileProvider"
-72-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:30:13-62
-73            android:authorities="com.lamuka.app.fileprovider"
-73-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:31:13-64
-74            android:exported="false"
-74-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:13-37
-75            android:grantUriPermissions="true" >
-75-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:33:13-47
-76            <meta-data
-76-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:34:13-36:64
-77                android:name="android.support.FILE_PROVIDER_PATHS"
-77-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:35:17-67
-78                android:resource="@xml/file_paths" />
-78-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:36:17-51
-79        </provider>
-80
-81        <service
-81-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:24:9-28:56
-82            android:name="com.equimaps.capacitor_background_geolocation.BackgroundGeolocationService"
-82-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:25:13-102
-83            android:enabled="true"
-83-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:26:13-35
-84            android:exported="true"
-84-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:27:13-36
-85            android:foregroundServiceType="location" />
-85-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:28:13-53
-86
-87        <receiver android:name="com.capacitorjs.plugins.localnotifications.TimedNotificationPublisher" />
-87-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:9-106
-87-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:19-103
-88        <receiver android:name="com.capacitorjs.plugins.localnotifications.NotificationDismissReceiver" />
-88-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:9-107
-88-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:19-104
-89        <receiver
-89-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:15:9-24:20
-90            android:name="com.capacitorjs.plugins.localnotifications.LocalNotificationRestoreReceiver"
-90-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:16:13-103
-91            android:directBootAware="true"
-91-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:17:13-43
-92            android:exported="false" >
-92-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:18:13-37
-93            <intent-filter>
-93-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:19:13-23:29
-94                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
-94-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:20:17-86
-94-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:20:25-83
-95                <action android:name="android.intent.action.BOOT_COMPLETED" />
-95-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:21:17-79
-95-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:21:25-76
-96                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-96-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:22:17-82
-96-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:22:25-79
-97            </intent-filter>
-98        </receiver>
-99
-100        <provider
-100-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:26:9-34:20
-101            android:name="com.capacitorjs.plugins.localnotifications.LocalNotificationsAssetProvider"
-101-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:27:13-102
-102            android:authorities="com.lamuka.app.localnotifications.fileprovider"
-102-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:28:13-83
-103            android:exported="false"
-103-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:29:13-37
-104            android:grantUriPermissions="true" >
-104-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:30:13-47
-105            <meta-data
-105-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:34:13-36:64
-106                android:name="android.support.FILE_PROVIDER_PATHS"
-106-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:35:17-67
-107                android:resource="@xml/localnotifications_provider_paths" />
-107-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:36:17-51
-108        </provider>
-109
-110        <service
-110-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:9-14:19
-111            android:name="com.capacitorjs.plugins.pushnotifications.MessagingService"
-111-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:13-86
-112            android:exported="false" >
-112-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:10:13-37
-113            <intent-filter>
-113-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-13:29
-114                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-114-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:17-78
-114-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:25-75
-115            </intent-filter>
-116        </service>
-117
-118        <receiver
-118-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:29:9-40:20
-119            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
-119-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:30:13-78
-120            android:exported="true"
-120-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:31:13-36
-121            android:permission="com.google.android.c2dm.permission.SEND" >
-121-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:32:13-73
-122            <intent-filter>
-122-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:33:13-35:29
-123                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-123-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:34:17-81
-123-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:34:25-78
-124            </intent-filter>
+69
+70            <!-- Liens partagés : ouvrent l'article ou la boutique dans l'app (vérifiés par /.well-known/assetlinks.json) -->
+71            <intent-filter android:autoVerify="true" >
+71-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:28:13-34:29
+71-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:28:28-53
+72                <action android:name="android.intent.action.VIEW" />
+72-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:29:17-69
+72-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:29:25-66
+73
+74                <category android:name="android.intent.category.DEFAULT" />
+74-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:30:17-76
+74-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:30:27-73
+75                <category android:name="android.intent.category.BROWSABLE" />
+75-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:31:17-78
+75-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:31:27-75
+76
+77                <data
+77-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:17-113
+78                    android:host="market.lamuka.tech"
+78-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:46-79
+79                    android:pathPrefix="/article/"
+79-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:80-110
+80                    android:scheme="https" />
+80-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:23-45
+81                <data
+81-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:17-113
+82                    android:host="market.lamuka.tech"
+82-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:46-79
+83                    android:pathPrefix="/boutique/"
+83-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:80-110
+84                    android:scheme="https" />
+84-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:23-45
+85            </intent-filter>
+86            <!-- Bouton « Ouvrir dans l'app » de la page web -->
+87            <intent-filter>
+87-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:36:13-41:29
+88                <action android:name="android.intent.action.VIEW" />
+88-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:29:17-69
+88-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:29:25-66
+89
+90                <category android:name="android.intent.category.DEFAULT" />
+90-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:30:17-76
+90-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:30:27-73
+91                <category android:name="android.intent.category.BROWSABLE" />
+91-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:31:17-78
+91-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:31:27-75
+92
+93                <data android:scheme="lamuka" />
+93-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:17-113
+93-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:32:23-45
+94            </intent-filter>
+95        </activity>
+96
+97        <provider
+98            android:name="androidx.core.content.FileProvider"
+98-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:46:13-62
+99            android:authorities="com.lamuka.app.fileprovider"
+99-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:47:13-64
+100            android:exported="false"
+100-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:48:13-37
+101            android:grantUriPermissions="true" >
+101-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:49:13-47
+102            <meta-data
+102-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:50:13-52:64
+103                android:name="android.support.FILE_PROVIDER_PATHS"
+103-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:51:17-67
+104                android:resource="@xml/file_paths" />
+104-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:52:17-51
+105        </provider>
+106
+107        <service
+107-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:24:9-28:56
+108            android:name="com.equimaps.capacitor_background_geolocation.BackgroundGeolocationService"
+108-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:25:13-102
+109            android:enabled="true"
+109-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:26:13-35
+110            android:exported="true"
+110-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:27:13-36
+111            android:foregroundServiceType="location" />
+111-->[:capacitor-community-background-geolocation] D:\lamuka-market\node_modules\@capacitor-community\background-geolocation\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:28:13-53
+112
+113        <receiver android:name="com.capacitorjs.plugins.localnotifications.TimedNotificationPublisher" />
+113-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:9-106
+113-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:19-103
+114        <receiver android:name="com.capacitorjs.plugins.localnotifications.NotificationDismissReceiver" />
+114-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:9-107
+114-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:19-104
+115        <receiver
+115-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:15:9-24:20
+116            android:name="com.capacitorjs.plugins.localnotifications.LocalNotificationRestoreReceiver"
+116-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:16:13-103
+117            android:directBootAware="true"
+117-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:17:13-43
+118            android:exported="false" >
+118-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:18:13-37
+119            <intent-filter>
+119-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:19:13-23:29
+120                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+120-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:20:17-86
+120-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:20:25-83
+121                <action android:name="android.intent.action.BOOT_COMPLETED" />
+121-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:21:17-79
+121-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:21:25-76
+122                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+122-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:22:17-82
+122-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:22:25-79
+123            </intent-filter>
+124        </receiver>
 125
-126            <meta-data
-126-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:37:13-39:40
-127                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
-127-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:38:17-92
-128                android:value="true" />
-128-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:39:17-37
-129        </receiver>
-130        <!--
-131             FirebaseMessagingService performs security checks at runtime,
-132             but set to not exported to explicitly avoid allowing another app to call it.
-133        -->
-134        <service
-134-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:46:9-53:19
-135            android:name="com.google.firebase.messaging.FirebaseMessagingService"
-135-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:47:13-82
-136            android:directBootAware="true"
-136-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:48:13-43
-137            android:exported="false" >
-137-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:49:13-37
-138            <intent-filter android:priority="-500" >
-138-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-13:29
-139                <action android:name="com.google.firebase.MESSAGING_EVENT" />
-139-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:17-78
-139-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:25-75
-140            </intent-filter>
-141        </service>
-142        <service
-142-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:54:9-63:19
-143            android:name="com.google.firebase.components.ComponentDiscoveryService"
-143-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:55:13-84
-144            android:directBootAware="true"
-144-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
-145            android:exported="false" >
-145-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:56:13-37
-146            <meta-data
-146-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:57:13-59:85
-147                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
-147-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:58:17-122
-148                android:value="com.google.firebase.components.ComponentRegistrar" />
-148-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:59:17-82
-149            <meta-data
-149-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:60:13-62:85
-150                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
-150-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:61:17-119
-151                android:value="com.google.firebase.components.ComponentRegistrar" />
-151-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:62:17-82
+126        <provider
+126-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:26:9-34:20
+127            android:name="com.capacitorjs.plugins.localnotifications.LocalNotificationsAssetProvider"
+127-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:27:13-102
+128            android:authorities="com.lamuka.app.localnotifications.fileprovider"
+128-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:28:13-83
+129            android:exported="false"
+129-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:29:13-37
+130            android:grantUriPermissions="true" >
+130-->[:capacitor-local-notifications] D:\lamuka-market\node_modules\@capacitor\local-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:30:13-47
+131            <meta-data
+131-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:50:13-52:64
+132                android:name="android.support.FILE_PROVIDER_PATHS"
+132-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:51:17-67
+133                android:resource="@xml/localnotifications_provider_paths" />
+133-->D:\lamuka-market\android\app\src\main\AndroidManifest.xml:52:17-51
+134        </provider>
+135
+136        <service
+136-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:9-14:19
+137            android:name="com.capacitorjs.plugins.pushnotifications.MessagingService"
+137-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:13-86
+138            android:exported="false" >
+138-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:10:13-37
+139            <intent-filter>
+139-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-13:29
+140                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+140-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:17-78
+140-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:25-75
+141            </intent-filter>
+142        </service>
+143
+144        <receiver
+144-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:29:9-40:20
+145            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+145-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:30:13-78
+146            android:exported="true"
+146-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:31:13-36
+147            android:permission="com.google.android.c2dm.permission.SEND" >
+147-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:32:13-73
+148            <intent-filter>
+148-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:33:13-35:29
+149                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+149-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:34:17-81
+149-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:34:25-78
+150            </intent-filter>
+151
 152            <meta-data
-152-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
-153                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
-153-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
-154                android:value="com.google.firebase.components.ComponentRegistrar" />
-154-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
-155            <meta-data
-155-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
-156                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
-156-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
-157                android:value="com.google.firebase.components.ComponentRegistrar" />
-157-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
-158            <meta-data
-158-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
-159                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
-159-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
-160                android:value="com.google.firebase.components.ComponentRegistrar" />
-160-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
-161            <meta-data
-161-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
-162                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
-162-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
-163                android:value="com.google.firebase.components.ComponentRegistrar" />
-163-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
-164        </service>
-165
-166        <activity
-166-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
-167            android:name="com.google.android.gms.common.api.GoogleApiActivity"
-167-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
-168            android:exported="false"
-168-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
-169            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-169-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
-170
-171        <provider
-171-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
-172            android:name="com.google.firebase.provider.FirebaseInitProvider"
-172-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
-173            android:authorities="com.lamuka.app.firebaseinitprovider"
-173-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
-174            android:directBootAware="true"
-174-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
-175            android:exported="false"
-175-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
-176            android:initOrder="100" />
-176-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
-177        <provider
-177-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-178            android:name="androidx.startup.InitializationProvider"
-178-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-179            android:authorities="com.lamuka.app.androidx-startup"
-179-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-180            android:exported="false" >
-180-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+152-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:37:13-39:40
+153                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+153-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:38:17-92
+154                android:value="true" />
+154-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:39:17-37
+155        </receiver>
+156        <!--
+157             FirebaseMessagingService performs security checks at runtime,
+158             but set to not exported to explicitly avoid allowing another app to call it.
+159        -->
+160        <service
+160-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:46:9-53:19
+161            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+161-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:47:13-82
+162            android:directBootAware="true"
+162-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:48:13-43
+163            android:exported="false" >
+163-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:49:13-37
+164            <intent-filter android:priority="-500" >
+164-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-13:29
+165                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+165-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:17-78
+165-->[:capacitor-push-notifications] D:\lamuka-market\node_modules\@capacitor\push-notifications\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:25-75
+166            </intent-filter>
+167        </service>
+168        <service
+168-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:54:9-63:19
+169            android:name="com.google.firebase.components.ComponentDiscoveryService"
+169-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:55:13-84
+170            android:directBootAware="true"
+170-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+171            android:exported="false" >
+171-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:56:13-37
+172            <meta-data
+172-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:57:13-59:85
+173                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+173-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:58:17-122
+174                android:value="com.google.firebase.components.ComponentRegistrar" />
+174-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:59:17-82
+175            <meta-data
+175-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:60:13-62:85
+176                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+176-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:61:17-119
+177                android:value="com.google.firebase.components.ComponentRegistrar" />
+177-->[com.google.firebase:firebase-messaging:25.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\fee7827030cf30b9c64fc7d59fae02bb\transformed\firebase-messaging-25.0.1\AndroidManifest.xml:62:17-82
+178            <meta-data
+178-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+179                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+179-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+180                android:value="com.google.firebase.components.ComponentRegistrar" />
+180-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
 181            <meta-data
-181-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-182                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-182-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-183                android:value="androidx.startup" />
-183-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+181-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+182                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+182-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+183                android:value="com.google.firebase.components.ComponentRegistrar" />
+183-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\df907beae055c1d2434697ac5cd0594d\transformed\firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
 184            <meta-data
-184-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
-185                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-185-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
-186                android:value="androidx.startup" />
-186-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+184-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+185                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+185-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+186                android:value="com.google.firebase.components.ComponentRegistrar" />
+186-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
 187            <meta-data
-187-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-188                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-188-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-189                android:value="androidx.startup" />
-189-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-190        </provider>
+187-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+188                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+188-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+189                android:value="com.google.firebase.components.ComponentRegistrar" />
+189-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\37804962654ec3e9f031e2012e83e63f\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+190        </service>
 191
-192        <meta-data
-192-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
-193            android:name="com.google.android.gms.version"
-193-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
-194            android:value="@integer/google_play_services_version" />
-194-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
-195
-196        <receiver
-196-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-197            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-197-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-198            android:directBootAware="false"
-198-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-199            android:enabled="true"
-199-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-200            android:exported="true"
-200-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-201            android:permission="android.permission.DUMP" >
-201-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-202            <intent-filter>
-202-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-203                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-203-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-203-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-204            </intent-filter>
-205            <intent-filter>
-205-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-206                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-206-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-206-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-207            </intent-filter>
-208            <intent-filter>
-208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-209                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-210            </intent-filter>
-211            <intent-filter>
-211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-212                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-212-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-212-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-213            </intent-filter>
-214        </receiver>
-215
-216        <service
-216-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
-217            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
-217-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
-218            android:exported="false" >
-218-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
-219            <meta-data
-219-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
-220                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
-220-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
-221                android:value="cct" />
-221-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
-222        </service>
-223        <service
-223-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
-224            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
-224-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
-225            android:exported="false"
-225-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
-226            android:permission="android.permission.BIND_JOB_SERVICE" >
-226-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
-227        </service>
-228
-229        <receiver
-229-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
-230            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
-230-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
-231            android:exported="false" />
-231-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
-232    </application>
-233
-234</manifest>
+192        <activity
+192-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+193            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+193-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+194            android:exported="false"
+194-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+195            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+195-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\4aef5d6dbfa2eab3e0cf75d9b9b7eb7a\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+196
+197        <provider
+197-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+198            android:name="com.google.firebase.provider.FirebaseInitProvider"
+198-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+199            android:authorities="com.lamuka.app.firebaseinitprovider"
+199-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+200            android:directBootAware="true"
+200-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+201            android:exported="false"
+201-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+202            android:initOrder="100" />
+202-->[com.google.firebase:firebase-common:22.0.1] C:\Users\joeld\.gradle\caches\8.14.3\transforms\cb546919c09df4bb1e2d2127157bcaa2\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+203        <provider
+203-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+204            android:name="androidx.startup.InitializationProvider"
+204-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+205            android:authorities="com.lamuka.app.androidx-startup"
+205-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+206            android:exported="false" >
+206-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+207            <meta-data
+207-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+208                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+208-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+209                android:value="androidx.startup" />
+209-->[androidx.emoji2:emoji2:1.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+210            <meta-data
+210-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+211                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+211-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+212                android:value="androidx.startup" />
+212-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\joeld\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+213            <meta-data
+213-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+214                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+215                android:value="androidx.startup" />
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+216        </provider>
+217
+218        <meta-data
+218-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+219            android:name="com.google.android.gms.version"
+219-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+220            android:value="@integer/google_play_services_version" />
+220-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\114baedee36b8bdac268f5386a7e6897\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+221
+222        <receiver
+222-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+223            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+224            android:directBootAware="false"
+224-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+225            android:enabled="true"
+225-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+226            android:exported="true"
+226-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+227            android:permission="android.permission.DUMP" >
+227-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+228            <intent-filter>
+228-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+229                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+229-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+230            </intent-filter>
+231            <intent-filter>
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+232                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+232-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+232-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+233            </intent-filter>
+234            <intent-filter>
+234-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+235                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+235-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+235-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+236            </intent-filter>
+237            <intent-filter>
+237-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+238                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\joeld\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+239            </intent-filter>
+240        </receiver>
+241
+242        <service
+242-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+243            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+243-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+244            android:exported="false" >
+244-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+245            <meta-data
+245-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+246                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+246-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+247                android:value="cct" />
+247-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\ea620a6b5afc7c5e432bbec109041d91\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+248        </service>
+249        <service
+249-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+250            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+250-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+251            android:exported="false"
+251-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+252            android:permission="android.permission.BIND_JOB_SERVICE" >
+252-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+253        </service>
+254
+255        <receiver
+255-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+256            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+256-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+257            android:exported="false" />
+257-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\joeld\.gradle\caches\8.14.3\transforms\1491c73c5d15eb22051217da9a2fb39c\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+258    </application>
+259
+260</manifest>

@@ -41,7 +41,7 @@ function notifyListeners() {
 }
 
 // Map API article fields to frontend format
-function mapArticle(a) {
+export function mapArticle(a) {
   if (!a || a.photo) return a; // already mapped or mock
   return {
     ...a,
