@@ -19,6 +19,6 @@ if ((Get-Item $tmp).Length -lt 5MB) { throw "fichier de carte trop petit : extra
 Copy-Item $tmp (Join-Path $root 'public\tiles\bzv.pmtiles') -Force
 node "$L\vps\run.mjs" "T=/var/www/lamuka-market/site/tiles/bzv.pmtiles; S=/root/backups/code/tiles-`$(date +%Y%m%d%H%M); mkdir -p `$S && cp `$T `$S/ && cp /root/tiles/bzv-new.pmtiles `$T.new && chown www-data:www-data `$T.new && mv `$T.new `$T && echo sauvegarde `$S && ls -la `$T"
 # Date de la carte livrée avec l'app (= date du fichier en ligne) : l'app ne retélécharge que des cartes plus récentes
-$ver = (Invoke-RestMethod "https://lamuka-market.lamuka-tech.com/api/v1/map-tiles").data.version
+$ver = (Invoke-RestMethod "https://market.lamuka.tech/api/v1/map-tiles").data.version
 if ($ver) { [IO.File]::WriteAllText((Join-Path $root 'public\tiles\version.json'), "{`"version`": $ver}`n") }
 Write-Host "Carte à jour (panneau en ligne). Pour l'application : .\scripts\publier-apk.ps1 -Notes `"Carte mise à jour`"" -ForegroundColor Green

@@ -1,4 +1,4 @@
-# Publie le site vitrine sur https://lamuka-market.lamuka-tech.com
+# Publie le site vitrine sur https://market.lamuka.tech (VPS 78.138.58.173, Caddy sert /var/www/lamuka-market/site)
 # Le dossier /app/ du serveur (APK des testeurs, publié par publier-apk.ps1) n'est jamais effacé.
 $ErrorActionPreference = 'Continue'  # les avertissements de vite/gradle sortent sur stderr : on vérifie les codes de retour
 function Check($etape) { if ($LASTEXITCODE) { Write-Host "Échec : $etape" -ForegroundColor Red; exit 1 } }

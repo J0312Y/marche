@@ -38,7 +38,7 @@ export default function Login({ onDone }) {
             <h1>Connexion</h1>
             <p className="muted">Accès réservé à l'équipe Lamuka.</p>
             {info && <p className="ok-msg">{info}</p>}
-            <label className="field"><span>E-mail</span><input type="email" autoComplete="username" autoFocus value={email} onChange={(e) => { setEmail(e.target.value); setErr(""); }} placeholder="prenom@lamuka-tech.com" /></label>
+            <label className="field"><span>E-mail</span><input type="email" autoComplete="username" autoFocus value={email} onChange={(e) => { setEmail(e.target.value); setErr(""); }} placeholder="prenom@lamuka.tech" /></label>
             <label className="field"><span>Mot de passe</span>
               <div className="pw-in"><input type={show ? "text" : "password"} autoComplete="current-password" value={password} onChange={(e) => { setPassword(e.target.value); setErr(""); }} />
                 <button type="button" onClick={() => setShow(!show)}>{show ? "Masquer" : "Afficher"}</button></div>

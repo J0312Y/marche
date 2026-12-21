@@ -38,7 +38,7 @@ export default function Settings({ go }) {
         </Card>
         <Card title="Configuré sur le serveur">
           <ul className="plain">
-            <li><b>Code de connexion</b> : envoyé par e-mail depuis support@lamuka-tech.com (fichier config/mail.php).</li>
+            <li><b>Code de connexion</b> : envoyé par e-mail depuis support@lamuka.tech (fichier config/mail.php).</li>
             <li><b>Notifications</b> : Firebase, projet lamuka-market (fichier config/firebase-service-account.json).</li>
             <li><b>Commission</b> : 10 % par défaut, modifiable commerce par commerce dans « Commerces ».</li>
           </ul>
