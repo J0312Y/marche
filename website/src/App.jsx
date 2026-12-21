@@ -296,15 +296,26 @@ function Split({ id, kicker, title, lead, ticks, visual, rev, tint, children }) 
 }
 
 function Download({ info }) {
+  // Tant que l'app n'est pas sur Google Play : téléchargement direct de l'APK publiée (scripts/publier-apk.ps1 → /app/version.json)
+  const [apk, setApk] = useState(null)
+  useEffect(() => {
+    fetch('/app/version.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then(setApk).catch(() => {})
+  }, [])
+  const store = info?.app?.store_url
   return (
     <section className="dl morph" id="telecharger" data-enter>
       <div className="wrap dl-in">
         <div>
           <p className="kicker" data-reveal="up">L’application</p>
-          <h2 data-words>{info?.app?.store_url ? 'Disponible sur Google Play' : 'Bientôt sur Google Play'}</h2>
-          <p className="lead" data-reveal="up" data-delay="200">{info?.app?.store_url ? 'Téléchargez Lamuka Market et commandez dès maintenant.' : `Lamuka Market est en cours de lancement${info?.cities ? ' à ' + info.cities : ''}. Laissez-nous un message pour recevoir le lien dès la sortie.`}</p>
+          <h2 data-words>{store ? 'Disponible sur Google Play' : apk ? 'Disponible sur Android' : 'Bientôt sur Google Play'}</h2>
+          <p className="lead" data-reveal="up" data-delay="200">{store ? 'Téléchargez Lamuka Market et commandez dès maintenant.'
+            : apk ? `Téléchargez Lamuka Market sur votre téléphone Android (version ${apk.version}, ${String(apk.size_mb).replace('.', ',')} Mo) et commandez dès maintenant. L’application arrive bientôt sur Google Play.`
+            : `Lamuka Market est en cours de lancement${info?.cities ? ' à ' + info.cities : ''}. Laissez-nous un message pour recevoir le lien dès la sortie.`}</p>
           <div className="cta-row" data-reveal="up" data-delay="300">
-            {info?.app?.store_url ? <Btn href={info.app.store_url} kind="btn-light" target="_blank" rel="noreferrer">Télécharger sur Google Play</Btn> : <>
+            {store ? <Btn href={store} kind="btn-light" target="_blank" rel="noreferrer">Télécharger sur Google Play</Btn> : apk ? <>
+              <Btn href={`/app/${apk.file}`} kind="btn-light" download>Télécharger l’app (Android)</Btn>
+              <Btn href="/tester" kind="btn-ghost-light">Comment l’installer</Btn>
+            </> : <>
               <Btn href={wa(info, 'Bonjour Lamuka, prévenez-moi à la sortie de l\'application.')} kind="btn-light" target="_blank" rel="noreferrer">Être prévenu sur WhatsApp</Btn>
               <Btn href={mail(info, 'Prévenez-moi à la sortie de Lamuka Market')} kind="btn-ghost-light">Par e-mail</Btn>
             </>}
